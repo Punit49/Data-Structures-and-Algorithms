@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Do_WHile" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Guess_The_Number" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Integers_With_Exactly_x_divisors" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Power_of_a_^_b" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q22_Print_Reverse_N_Natural_Nums" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q23_Multiplication_Table" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q24_sum_of_n_terms" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q25_sum_of_even_odd_numbers_separately" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q26_Factors_of_N" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q27_Sum_Of_Factors_Of_N" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

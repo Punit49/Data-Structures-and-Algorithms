@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Arrays_inAscending_orNot" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Build_Array" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/FindDifferenceInTwoArrays" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/LC-169-MajorityElement" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MaxConsecutiveOnes" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MergeSortedArrays" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ReplaceElementswithGreatestElementonRightSide" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Second_Largest" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Second_Smallest" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Sum_of_unique_Elements" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/copy_and_reverse_array" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/removeDuplicates" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/validMountainArray" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

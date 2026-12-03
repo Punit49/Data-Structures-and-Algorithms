@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Count Prime Numbers from 1 to N" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Find the First N Prime Numbers" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Find the Nth Prime Number" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Prime_Numbers_From_1_To_N" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print prime numbers for multiple test cases" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Sum_of_prime_Numbers_till_N" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/get prime numbers between L and R" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

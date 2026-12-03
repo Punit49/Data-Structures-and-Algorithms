@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Arrays/2D_Arrays/2D_Arrays.iml" filepath="$PROJECT_DIR$/Arrays/2D_Arrays/2D_Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Control_Statements/Control_Statements.iml" filepath="$PROJECT_DIR$/Control_Statements/Control_Statements.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA_PROBLEMS.iml" filepath="$PROJECT_DIR$/DSA_PROBLEMS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Two_Pointers/Medium/DutchNationalFlag/DutchNationalFlag.iml" filepath="$PROJECT_DIR$/Arrays/Two_Pointers/Medium/DutchNationalFlag/DutchNationalFlag.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dynamic_programming/Dynamic_programming.iml" filepath="$PROJECT_DIR$/Dynamic_programming/Dynamic_programming.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Two_Pointers/Easy/Easy.iml" filepath="$PROJECT_DIR$/Arrays/Two_Pointers/Easy/Easy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Binary_Search/Easy/Easy2.iml" filepath="$PROJECT_DIR$/Binary_Search/Easy/Easy2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Strings/Easy/Easy3.iml" filepath="$PROJECT_DIR$/Strings/Easy/Easy3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Easy/Easy4.iml" filepath="$PROJECT_DIR$/Arrays/Easy/Easy4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Easy/Easy5.iml" filepath="$PROJECT_DIR$/Recursion/Easy/Easy5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Math_Problems/Easy/Easy6.iml" filepath="$PROJECT_DIR$/Math_Problems/Easy/Easy6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Loops/Fibonaaci/Fibonaaci.iml" filepath="$PROJECT_DIR$/Loops/Fibonaaci/Fibonaaci.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Two_Pointers/Hard/Hard.iml" filepath="$PROJECT_DIR$/Arrays/Two_Pointers/Hard/Hard.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Hashing/HashMaps/HashMaps.iml" filepath="$PROJECT_DIR$/Hashing/HashMaps/HashMaps.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Intervals/Intervals.iml" filepath="$PROJECT_DIR$/Arrays/Intervals/Intervals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Loops/Loops.iml" filepath="$PROJECT_DIR$/Loops/Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Medium/Medium.iml" filepath="$PROJECT_DIR$/Recursion/Medium/Medium.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Strings/Medium/Medium2.iml" filepath="$PROJECT_DIR$/Strings/Medium/Medium2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Math_Problems/Medium/Medium3.iml" filepath="$PROJECT_DIR$/Math_Problems/Medium/Medium3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Two_Pointers/Medium/Medium4.iml" filepath="$PROJECT_DIR$/Arrays/Two_Pointers/Medium/Medium4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Medium/Medium5.iml" filepath="$PROJECT_DIR$/Arrays/Medium/Medium5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Binary_Search/Medium/Medium6.iml" filepath="$PROJECT_DIR$/Binary_Search/Medium/Medium6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/2D_Arrays/Medium/Medium7.iml" filepath="$PROJECT_DIR$/Arrays/2D_Arrays/Medium/Medium7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Number_System/Number_System.iml" filepath="$PROJECT_DIR$/Number_System/Number_System.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Loops/PRIME_PATTERN/PRIME_PATTERN.iml" filepath="$PROJECT_DIR$/Loops/PRIME_PATTERN/PRIME_PATTERN.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Pattern_Programming/Pattern_Programming.iml" filepath="$PROJECT_DIR$/Pattern_Programming/Pattern_Programming.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Prefix Sum-Running Sum/Prefix Sum-Running Sum.iml" filepath="$PROJECT_DIR$/Arrays/Prefix Sum-Running Sum/Prefix Sum-Running Sum.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Hashing/PrefixSum/PrefixSum.iml" filepath="$PROJECT_DIR$/Hashing/PrefixSum/PrefixSum.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Loops/Prime_Factors/Prime_Factors.iml" filepath="$PROJECT_DIR$/Loops/Prime_Factors/Prime_Factors.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Medium/SUBARRAYS/SUBARRAYS.iml" filepath="$PROJECT_DIR$/Arrays/Medium/SUBARRAYS/SUBARRAYS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sliding_Window/Sliding_Window.iml" filepath="$PROJECT_DIR$/Sliding_Window/Sliding_Window.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sorting/Sorting.iml" filepath="$PROJECT_DIR$/Sorting/Sorting.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Two_Pointers/Two_Pointers.iml" filepath="$PROJECT_DIR$/Two_Pointers/Two_Pointers.iml" />
+    </modules>
+  </component>
+</project>

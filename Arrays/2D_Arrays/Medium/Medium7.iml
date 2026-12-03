@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Rotate_Image_90_degree" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Set_zeroes_in_rows_and_col" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/search_2d_matrix" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

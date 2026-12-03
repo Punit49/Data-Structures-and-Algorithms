@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Concatenate_Array_Manually" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DuplicateZeroes" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q1. Rotate_Array_By_one_element_Right" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q10. Multiplication_of_prev__and_next" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q11. Sum_of_Absolute_differences" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q12. Minimum_of_(a+b, c)" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q2. Rotate_By_k_elements_Left" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q3. Reverse_Array__Two_Pointers" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q4. Rotate_Array_By_k_element_Right" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q5. Move_Negativs_to_One_end" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q6. Move_Negativs_to_Right" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q7. Move_Negativs_to_Left_Maintaining_Position" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q8. Two_Sum_Problem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q9. Move_Zeroes_To_End" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
