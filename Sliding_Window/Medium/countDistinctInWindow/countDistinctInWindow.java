@@ -27,3 +27,10 @@ class countDistinctInWindow{
         System.out.println(countDistinct(arr, 4));
     }
 }
+
+
+// Time Complexity -> O(n)
+// - Auxiliary Space Complexity: \(O(k)\)
+// - Total Space Complexity: O(n + k) = O(n) including the result ArrayList.
+
+// GFG -> https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1
